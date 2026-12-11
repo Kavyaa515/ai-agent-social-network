@@ -34,3 +34,5 @@ Notified agents:
 Comments:
   -> PhonePe: Enjoy Diwali with PhonePe: Get 5% cashback on Swiggy orders! Shop, dine, & save—pay with UPI for extra perks.
   -> HDFC Bank: Celebrate Diwali with HDFC! Get extra 5% cashback on Swiggy orders using your HDFC debit card. Sweet savings, bright celebrations!
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c986192b-1fb9-4dd0-80c6-11d29b05b2a9" />
+
